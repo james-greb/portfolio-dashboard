@@ -294,12 +294,12 @@
     <div>
       <h1>Market Intelligence Dashboard</h1>
       <div class="subtitle">
-        Multi-strategy analysis · Updated 2026-12-17 17:19 UTC
+        Multi-strategy analysis · Updated 2026-12-18 16:55 UTC
       </div>
     </div>
     <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
       <span class="ai-badge">⚡ AI-Generated Analysis</span>
-      <span style="font-size:11px;color:var(--muted)">December 17, 2026</span>
+      <span style="font-size:11px;color:var(--muted)">December 18, 2026</span>
     </div>
   </header>
 
@@ -381,11 +381,11 @@
         ">
         Elevated Risk — BUY
       </div>
-      <div class="lens-body">Tail risk indicators are elevated. VIX at 20.8 (78th historical percentile) signals above-average implied volatility. The options market is pricing meaningful left-tail risk. Convexity protection is attractive at current premiums — the cost of insurance is rising but so is the probability of needing it.</div>
+      <div class="lens-body">Tail risk indicators are elevated. VIX at 18.0 (55th historical percentile) signals above-average implied volatility. The options market is pricing meaningful left-tail risk. Convexity protection is attractive at current premiums — the cost of insurance is rising but so is the probability of needing it.</div>
       <div class="stat-row">
-        <div class="stat-chip"><span class="sck">VIX</span><span class="scv">20.8</span></div>
+        <div class="stat-chip"><span class="sck">VIX</span><span class="scv">18.0</span></div>
         <div class="stat-chip"><span class="sck">Signal</span><span class="scv">7.0/10</span></div>
-        <div class="stat-chip"><span class="sck">VIX pct</span><span class="scv">78th</span></div>
+        <div class="stat-chip"><span class="sck">VIX pct</span><span class="scv">55th</span></div>
       </div>
       <div class="lens-implication">Add tail protection; consider OTM puts on broad indices or hold TAIL/CAOS ETFs at full weight.</div>
     </div>
@@ -398,11 +398,11 @@
         ">
         Expansion
       </div>
-      <div class="lens-body">The macro cycle is in expansion: growth is positive (1.6% INDPRO YoY) with manageable inflation (3.4% CPI YoY). Debt cycle stress is 4.2/10. Yield curve stands at 0.19pp. The closest historical period is GFC deflationary deleveraging — . Historically, this quadrant favors equities, commodities, and cyclical assets.</div>
+      <div class="lens-body">The macro cycle is in expansion: growth is positive (1.6% INDPRO YoY) with manageable inflation (3.4% CPI YoY). Debt cycle stress is 4.2/10. Yield curve stands at 0.18pp. The closest historical period is GFC deflationary deleveraging — . Historically, this quadrant favors equities, commodities, and cyclical assets.</div>
       <div class="stat-row">
         <div class="stat-chip"><span class="sck">CPI YoY</span><span class="scv">3.4%</span></div>
         <div class="stat-chip"><span class="sck">Debt Cycle</span><span class="scv">4.2/10</span></div>
-        <div class="stat-chip"><span class="sck">Yield Curve</span><span class="scv">0.19pp</span></div>
+        <div class="stat-chip"><span class="sck">Yield Curve</span><span class="scv">0.18pp</span></div>
       </div>
       
       <div style="font-size:11px;color:var(--muted);margin-top:8px">
@@ -420,14 +420,14 @@
         ">
         Bull Trend
       </div>
-      <div class="lens-body">The statistical regime model places the market in Bull Trend with 100% probability. Bayesian credible interval for this regime: [58%, 86%] at 90% confidence. Model uncertainty is high at 60%. The HMM uses four states ordered by expected return: Crisis → Stressed → Bull Trend → Bull Quiet.</div>
+      <div class="lens-body">The statistical regime model places the market in Bull Trend with 100% probability. Bayesian credible interval for this regime: [35%, 85%] at 90% confidence. Model uncertainty is high at 60%. The HMM uses four states ordered by expected return: Crisis → Stressed → Bull Trend → Bull Quiet.</div>
       <!-- Regime probabilities -->
       
       <div style="display:flex;align-items:center;gap:8px;margin:4px 0;font-size:12px">
-        <div style="width:90px;color:var(--muted)">bull quiet</div>
+        <div style="width:90px;color:var(--muted)">stressed</div>
         <div style="flex:1;background:var(--surface2);border-radius:2px;height:6px;overflow:hidden">
           <div style="width:0%;height:100%;background:
-            var(--green)
+            var(--orange)
             ;border-radius:2px"></div>
         </div>
         <div style="width:35px;text-align:right;color:var(--muted)">0%</div>
@@ -444,20 +444,20 @@
       </div>
       
       <div style="display:flex;align-items:center;gap:8px;margin:4px 0;font-size:12px">
-        <div style="width:90px;color:var(--muted)">crisis</div>
+        <div style="width:90px;color:var(--muted)">bull quiet</div>
         <div style="flex:1;background:var(--surface2);border-radius:2px;height:6px;overflow:hidden">
           <div style="width:0%;height:100%;background:
-            var(--red);border-radius:2px"></div>
+            var(--green)
+            ;border-radius:2px"></div>
         </div>
         <div style="width:35px;text-align:right;color:var(--muted)">0%</div>
       </div>
       
       <div style="display:flex;align-items:center;gap:8px;margin:4px 0;font-size:12px">
-        <div style="width:90px;color:var(--muted)">stressed</div>
+        <div style="width:90px;color:var(--muted)">crisis</div>
         <div style="flex:1;background:var(--surface2);border-radius:2px;height:6px;overflow:hidden">
           <div style="width:0%;height:100%;background:
-            var(--orange)
-            ;border-radius:2px"></div>
+            var(--red);border-radius:2px"></div>
         </div>
         <div style="width:35px;text-align:right;color:var(--muted)">0%</div>
       </div>
@@ -524,11 +524,11 @@
         var(--green)">
         Regime Stable
       </div>
-      <div class="lens-body">Systemic risk indicators are stable (score 0.3/10). The current regime has been running for 193 days without statistical evidence of a break. Debt-to-GDP at 121% is a structural risk but not an immediate catalyst. BOCPD run-length distribution suggests continuity.</div>
+      <div class="lens-body">Systemic risk indicators are stable (score 0.3/10). The current regime has been running for 193 days without statistical evidence of a break. Debt-to-GDP at 122% is a structural risk but not an immediate catalyst. BOCPD run-length distribution suggests continuity.</div>
       <div class="stat-row">
         <div class="stat-chip"><span class="sck">Run Length</span><span class="scv">193d</span></div>
         <div class="stat-chip"><span class="sck">CP Score</span><span class="scv">0.3/10</span></div>
-        <div class="stat-chip"><span class="sck">Debt/GDP</span><span class="scv">121%</span></div>
+        <div class="stat-chip"><span class="sck">Debt/GDP</span><span class="scv">122%</span></div>
       </div>
       <div class="lens-implication">No systemic alarm; maintain current positioning; monitor debt-to-GDP trajectory.</div>
     </div>
@@ -565,7 +565,7 @@
 
   <!-- ── Footer ── -->
   <footer class="site-footer">
-    Market Intelligence Dashboard · December 17, 2026<br>
+    Market Intelligence Dashboard · December 18, 2026<br>
     Data sources: Federal Reserve, FRED, yfinance (public) · Models: HMM, Bayesian inference, BOCPD, GPR/EPU/STLFSI composite<br>
     <span style="color:#374151">Updated daily · AI-generated · Not financial advice</span>
   </footer>
